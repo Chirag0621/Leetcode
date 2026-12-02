@@ -1,15 +1,14 @@
 class Solution {
 public:
     bool carPooling(vector<vector<int>>& trips, int capacity) {
+        //Revisied
         vector<int> diff(1001,0);
         for(auto it : trips){
-            int start = it[1];
-            int end = it[2];
-            int passenger = it[0];
-
-            diff[start] += passenger;
-            diff[end] -= passenger;
-
+            int l = it[1];
+            int r = it[2];
+            int pass = it[0];
+            diff[l]+=pass;
+            diff[r]-=pass;
         }
         int curr = 0;
         for(auto it : diff){
@@ -19,5 +18,6 @@ public:
             }
         }
         return true;
+        
     }
 };
