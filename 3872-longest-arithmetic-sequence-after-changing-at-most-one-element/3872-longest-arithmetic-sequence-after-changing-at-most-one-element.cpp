@@ -1,5 +1,6 @@
 class Solution {
 public:
+    //Day 7 Revision
     int longestArithmetic(vector<int>& nums) {
         int n = nums.size();
         if (n <= 2)
